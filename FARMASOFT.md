@@ -1,2 +1,2 @@
-Welcome to the Drogueria wiki!
+
 DESCRIPCION DEL DISEÑO DEL PROGRAMA FARMASOFT
